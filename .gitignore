@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+*.code-workspace
+
+# Logs & secrets
+*.log
+.env
+.env.*
+!.env.example
+
+# Node / TypeScript (open-multi-agent-main and any future JS at root)
+node_modules/
+dist/
+coverage/
+*.tgz

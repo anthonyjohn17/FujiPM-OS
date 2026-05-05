@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "label": "Indie developer",
+    "intro_blockquote": "One sentence about yourself for the external week note."
+  },
+  "categories": [],
+  "external_report": {
+    "title_pattern": "Week note #{{number}} | {{date_range}}",
+    "topic_count": "3-5",
+    "style_notes": "Plain language, facts over slogans, concrete details and numbers. End each topic with one bold takeaway.",
+    "closing_section": "Next week",
+    "target_audience": "Peers and interested readers"
+  },
+  "sensitive_filters": [
+    {
+      "category": "Financial",
+      "description": "Positions, amounts, returns, income figures",
+      "examples": ["bought ticker XX", "income XX this month"]
+    },
+    {
+      "category": "People and hiring",
+      "description": "Candidate names, interview notes, salaries",
+      "examples": ["interviewed Jane Doe", "offer at 30K"]
+    },
+    {
+      "category": "Operating metrics",
+      "description": "Exact followers, DAU, conversion, etc.",
+      "examples": ["5k newsletter subs", "3.2% conversion"]
+    },
+    {
+      "category": "Security and privacy",
+      "description": "Server config, secrets, internal URLs, VPN details",
+      "examples": ["server IP", "API key", "VPN profile"]
+    }
+  ],
+  "file_naming": {
+    "internal": "weekly_internal_{{start_date}}-{{end_date}}.md",
+    "external": "weekly_external_{{start_date}}-{{end_date}}.md",
+    "date_format": "YYYYMMDD"
+  }
+}

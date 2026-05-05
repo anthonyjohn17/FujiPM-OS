@@ -1,0 +1,58 @@
+{
+  "name": "open-multi-agent",
+  "version": "0.2.0",
+  "description": "TypeScript multi-agent orchestration: model-agnostic teams, task scheduling, and inter-agent messaging.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "multi-agent",
+    "orchestration",
+    "llm",
+    "claude",
+    "openai",
+    "tool-use",
+    "agent-framework"
+  ],
+  "author": "anthonyjohn17 (https://github.com/anthonyjohn17)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthonyjohn17/FujiPM-OS.git",
+    "directory": "open-multi-agent-main"
+  },
+  "bugs": {
+    "url": "https://github.com/anthonyjohn17/FujiPM-OS/issues"
+  },
+  "homepage": "https://github.com/anthonyjohn17/FujiPM-OS/tree/main/open-multi-agent-main#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "openai": "^4.73.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
