@@ -150,13 +150,12 @@ For creative and strategic scenarios (especially for PM / AI architect roles), s
 ## Publish to GitHub
 
 1. On GitHub, create a repository named **`FujiPM-OS`** (empty: no README, no license wizard if you already have them here).
-2. From this folder:
+2. From this folder (this tree already has a `main` branch with commits):
    ```bash
    git remote add origin https://github.com/anthonyjohn17/FujiPM-OS.git
-   git add .
-   git commit -m "Initial commit: FujiPM OS"
    git push -u origin main
    ```
+   If your local repo is still empty instead, run `git add .` and `git commit -m "Initial commit: FujiPM OS"` before `git push`.
 3. Enable **GitHub Actions** if prompted; workflows in `.github/workflows/` run `lint` + `tests` on `open-multi-agent-main` for Node 18 / 20 / 22.
 
 Set the repo **About** description to something like: *FujiPM OS — multi-agent TypeScript runtime + Claude skills for editorial and weekly workflows.*
